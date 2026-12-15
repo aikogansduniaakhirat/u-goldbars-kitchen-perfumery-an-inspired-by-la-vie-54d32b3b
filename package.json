@@ -1,0 +1,8 @@
+{
+  "name": "makefun-entry",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
